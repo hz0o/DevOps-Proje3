@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+.vscode/
+**/node_modules/
+*.log
+.DS_Store
+appsettings.Development.json
